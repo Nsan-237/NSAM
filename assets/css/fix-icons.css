@@ -1,0 +1,232 @@
+/* 
+   Mapping missing icomoon icons to FontAwesome 6
+   This fixes "empty squares" in the UI.
+*/
+
+[class^="icon-"],
+[class*=" icon-"] {
+    font-family: "Font Awesome 6 Free" !important;
+    font-weight: 900 !important;
+    font-style: normal !important;
+}
+
+.icon-avatar:before {
+    content: "\f007";
+}
+
+.icon-phone-call:before {
+    content: "\f095";
+}
+
+.icon-message:before {
+    content: "\f0e0";
+}
+
+.icon-location:before {
+    content: "\f3c5";
+}
+
+.icon-magnifying-glass:before {
+    content: "\f002";
+}
+
+.icon-shopping-cart:before {
+    content: "\f07a";
+}
+
+.icon-volunteer:before {
+    content: "\f4c4";
+}
+
+.icon-right-arrow:before {
+    content: "\f061";
+}
+
+.icon-left-arrow:before {
+    content: "\f060";
+}
+
+.icon-up-arrow:before {
+    content: "\f062";
+}
+
+.icon-down-arrow:before {
+    content: "\f063";
+}
+
+.icon-solidarity:before {
+    content: "\f4c2";
+}
+
+.icon-gift-box:before {
+    content: "\f06b";
+}
+
+.icon-double-quotes:before {
+    content: "\f10d";
+}
+
+.icon-apple:before {
+    content: "\f179";
+}
+
+.icon-health-insurance:before {
+    content: "\f477";
+}
+
+.icon-business-partnership:before {
+    content: "\f2b5";
+}
+
+.icon-target:before {
+    content: "\f140";
+}
+
+.icon-solidarity-1:before {
+    content: "\f4c2";
+}
+
+.icon-charity:before {
+    content: "\f4b9";
+}
+
+.icon-generous:before {
+    content: "\f4b9";
+}
+
+.icon-fundraiser:before {
+    content: "\f4b9";
+}
+
+.icon-chat:before {
+    content: "\f086";
+}
+
+.icon-bonus:before {
+    content: "\f06b";
+}
+
+.icon-fingerprint-scan:before {
+    content: "\f577";
+}
+
+.icon-account:before {
+    content: "\f2bd";
+}
+
+.icon-charity-1:before {
+    content: "\f4b9";
+}
+
+.icon-target-1:before {
+    content: "\f140";
+}
+
+.icon-help:before {
+    content: "\f05a";
+}
+
+/* Sticky Header Overlap Fix */
+.main-header.stricky-fixed {
+    background-color: rgba(255, 255, 255, 0.95) !important;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* Ensure 'Sign Drug-Free Pledge' button doesn't wrap awkwardly */
+.main-menu__btn {
+    white-space: nowrap !important;
+    display: inline-flex !important;
+    align-items: center;
+}
+
+/* Navbar Pledge Button Design Sync */
+.main-menu__btn {
+    background-color: var(--oxpins-primary) !important;
+    /* Red */
+    color: var(--oxpins-white) !important;
+    height: 100% !important;
+    min-height: 90px;
+    padding: 0 40px !important;
+    display: flex !important;
+    align-items: center !important;
+    line-height: 1.2 !important;
+    text-align: left !important;
+    text-transform: none !important;
+    font-weight: 700 !important;
+    border-radius: 0 !important;
+    align-self: stretch;
+}
+
+.main-menu__btn:hover {
+    background-color: var(--oxpins-black) !important;
+    color: var(--oxpins-white) !important;
+}
+
+.main-menu__btn:before {
+    content: "" !important;
+    position: absolute !important;
+    top: 0 !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: -2000px !important;
+    /* Bleed way past the container edge */
+    background-color: var(--oxpins-primary) !important;
+    z-index: -1 !important;
+    display: block !important;
+    transition: all 500ms ease !important;
+}
+
+.main-menu__btn:hover:before {
+    background-color: var(--oxpins-black) !important;
+}
+
+.main-menu__btn i {
+    font-size: 28px !important;
+    margin-right: 15px !important;
+    color: var(--oxpins-white) !important;
+    position: relative;
+    z-index: 2;
+}
+
+.main-menu__btn span {
+    font-size: 16px !important;
+    padding-right: 0 !important;
+    position: relative;
+    z-index: 2;
+}
+
+/* Navbar Container adjustments for Full-Width Bleed */
+.main-menu__wrapper {
+    padding-right: 0 !important;
+    /* Remove right padding to allow button bleed to edge */
+}
+
+.main-menu__right-bottom {
+    background-color: var(--oxpins-base) !important;
+    /* Blue */
+    padding-left: 30px !important;
+    padding-right: 0 !important;
+    border-top-left-radius: 30px !important;
+    height: 90px;
+    display: flex;
+    align-items: stretch !important;
+    overflow: visible !important;
+    /* Ensure bleed isn't clipped early */
+}
+
+.main-menu__main-menu-box,
+.main-menu__main-menu-content-box,
+.main-menu__search-cat-btn-box,
+.main-menu__btn-box {
+    display: flex;
+    align-items: stretch !important;
+    height: 100%;
+}
+
+.main-menu__list>li>a {
+    color: var(--oxpins-white) !important;
+}
+
+.main-menu__list>li:hover>a {
+    color: var(--oxpins-primary) !important;
+}
